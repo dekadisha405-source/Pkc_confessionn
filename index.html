@@ -1,226 +1,84 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="as">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PKC Confession</title>
-
+<title>💙নীলাৰ দেশ💙</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-
-body{
- font-family:Arial,sans-serif;
- background:#eef5fc;
- color:#15395e;
-}
-
-nav{
- display:flex;
- justify-content:space-between;
- align-items:center;
- padding:17px 20px;
- background:#fff;
-}
-
-.logo-text{
- font-size:19px;
- font-weight:900;
- letter-spacing:1px;
-}
-
-nav span{
- color:#4386c4;
- font-size:12px;
-}
-
-.cover{
- background:#103b69;
- padding:35px 20px 45px;
- color:white;
- border-radius:0 0 35px 35px;
-}
-
-.cover small{
- color:#b5d9ff;
- letter-spacing:3px;
-}
-
-.cover h1{
- font-size:34px;
- margin:15px 0;
-}
-
-.cover p{
- font-size:14px;
- line-height:1.8;
-}
-
-.college{
- margin:-20px 18px 0;
- background:white;
- border-radius:22px;
- padding:12px;
- box-shadow:0 8px 25px #c7d8e9;
-}
-
-.college img{
- width:100%;
- height:190px;
- object-fit:cover;
- border-radius:15px;
-}
-
-.college-info{
- text-align:center;
- padding:15px 5px;
-}
-
-.college-info h3{
- font-size:17px;
-}
-
-.college-info p{
- font-size:12px;
- color:#7290ae;
- margin-top:6px;
-}
-
-.heading{
- text-align:center;
- margin:30px 0 15px;
-}
-
-.heading h2{
- font-size:23px;
-}
-
-.heading p{
- color:#7591ad;
- font-size:13px;
- margin-top:8px;
-}
-
-.main-card{
- margin:18px;
- background:white;
- padding:25px 20px;
- border-radius:22px;
- text-align:center;
-}
-
-.envelope{
- font-size:38px;
- margin-bottom:12px;
-}
-
-.main-card h2{
- margin-bottom:12px;
-}
-
-.main-card p{
- color:#708aa5;
- font-size:14px;
- line-height:1.8;
-}
-
-.btn{
- display:block;
- margin-top:20px;
- background:#155b99;
- color:white;
- text-decoration:none;
- padding:15px;
- border-radius:12px;
- font-weight:bold;
-}
-
-.note{
- margin:18px;
- padding:22px;
- background:#d9ebfc;
- border-radius:20px;
- text-align:center;
-}
-
-.note h3{
- margin-bottom:10px;
-}
-
-.note p{
- font-size:13px;
- line-height:1.8;
-}
-
-footer{
- background:#103b69;
- color:white;
- text-align:center;
- padding:28px 15px;
- margin-top:30px;
- line-height:2;
- font-size:13px;
-}
-
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:linear-gradient(180deg,#d6ecff,#fff,#cce6ff);min-height:100vh;padding:18px 14px 85px}
+.poster{max-width:480px;margin:0 auto;background:linear-gradient(180deg,#eaf5ff,#fff);border:2px solid #a8d0ff;border-radius:28px;padding:24px 18px 18px;box-shadow:0 10px 30px rgba(11,61,122,.18);position:relative;overflow:hidden}
+.title{text-align:center;color:#0b3d7a;font-size:34px;font-weight:bold}
+.logo-box{text-align:center;margin:16px 0 6px}
+.logo-box img{width:125px;height:125px;object-fit:contain;border-radius:50%;background:#fff;padding:5px;box-shadow:0 5px 20px rgba(11,61,122,.25)}
+.college{text-align:center;color:#0b3d7a;font-size:21px;font-weight:800;letter-spacing:1px}
+textarea{width:100%;height:150px;margin-top:18px;padding:15px;border:2px solid #cce6ff;border-radius:18px;resize:none;font-size:17px;outline:none;text-align:center;background:#fff}
+input,select{width:100%;padding:13px;margin-top:10px;border:2px solid #cce6ff;border-radius:15px;font-size:15px;outline:none;background:#fff}
+.moods{display:flex;justify-content:space-between;margin-top:14px}
+.mood{font-size:27px;width:50px;height:50px;border-radius:50%;border:2px solid #cce6ff;background:#eef6ff;cursor:pointer}
+.mood.active{background:#0b4a8f}
+.btn{width:100%;padding:16px;margin-top:14px;border:none;border-radius:16px;font-size:17px;font-weight:bold;cursor:pointer;color:#fff}
+.insta{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.blue{background:#0b4a8f}
+.white{background:#fff;color:#0b4a8f;border:2px solid #0b4a8f}
+.corner{position:absolute;right:12px;bottom:48px;width:108px;height:74px;object-fit:cover;border-radius:15px;border:3px solid #fff;box-shadow:0 5px 15px rgba(0,0,0,.25)}
+.handle{text-align:center;color:#0b4a8f;font-weight:bold;margin-top:55px;font-size:17px}
+.footer{position:fixed;left:0;right:0;bottom:0;background:#0b4a8f;color:#fff;text-align:center;padding:14px;font-weight:bold}
 </style>
 </head>
-
 <body>
+<div class="poster">
+  <div class="title">💙নীলাৰ দেশ💙</div>
+  <div class="logo-box"><img src="logo.png" alt="College Logo"></div>
+  <div class="college">PUB KAMRUP COLLEGE</div>
 
-<nav>
- <div class="logo-text">PKC.</div>
- <span>@pkc_confession</span>
-</nav>
+  <div class="moods" id="moods">
+    <button class="mood">😊</button><button class="mood">😍</button><button class="mood">😂</button>
+    <button class="mood">😢</button><button class="mood">😴</button><button class="mood">🥰</button>
+  </div>
 
-<section class="cover">
- <small>THE LAND OF BLUE</small>
- <h1>PKC Confession</h1>
- <p>
-  A little corner of our college
-  where stories, feelings and memories
-  come together. 🤍
- </p>
-</section>
+  <textarea id="msg" placeholder="এটা emoji দি নিজৰ আজিৰ college mood বুজোৱা...😊&#10;&#10;Tumar confession tu iyat likha..."></textarea>
+  <input id="name" placeholder="Nickname (optional)">
+  <select id="cat"><option>Confession</option><option>Crush</option><option>Friendship</option><option>Funny</option><option>Question</option></select>
 
-<section class="college">
- <img src="college.jpg" alt="Pub Kamrup College">
- <div class="college-info">
-  <h3>PUB KAMRUP COLLEGE</h3>
-  <p>BAIHATA CHARIALI • ASSAM • 1972</p>
- </div>
-</section>
+  <button class="btn insta" onclick="shareInstagram()">📸 Instagram t Post / Story Diya</button>
+  <button class="btn blue" onclick="copyCaption()">📋 Caption Copy Kora</button>
+  <button class="btn white" onclick="openInsta()">Instagram Page Khula</button>
 
-<section class="heading">
- <h2>Your Story Begins Here</h2>
- <p>Every PKCIAN has something to share.</p>
-</section>
+  <img class="corner" src="college.jpg" alt="College">
+  <div class="handle">@pkc_confessionn</div>
+</div>
+<div class="footer">@pkc_confessionn</div>
 
-<section class="main-card">
- <div class="envelope">💌</div>
- <h2>Send a Confession</h2>
- <p>
-  Have a secret, a memory or something
-  on your mind? Share it with us.
- </p>
- <a class="btn"
- href="https://forms.google.com/">
- SEND YOUR STORY →
- </a>
-</section>
-
-<section class="note">
- <h3>🤍 A Note From Admin</h3>
- <p>
-  Keep it respectful. Spread positivity.
-  Let's make our PKC community beautiful.
- </p>
-</section>
-
-<footer>
- <h2>PKC CONFESSION</h2>
- <p>One College • Endless Stories</p>
- <p>Made with love for PKCIANs 💙</p>
-</footer>
-
+<script>
+let mood="😊";
+document.querySelectorAll(".mood").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".mood").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active"); mood=b.textContent;
+});
+function makeText(){
+  let msg=document.getElementById("msg").value.trim();
+  if(!msg){alert("Age confession tu likha brohh!");return null}
+  let name=document.getElementById("name").value||"Anonymous";
+  let cat=document.getElementById("cat").value;
+  return `💙নীলাৰ দেশ💙\nPUB KAMRUP COLLEGE\n\n${mood} ${msg}\n\n- ${name} | ${cat}\n\n@pkc_confessionn\n#PKC #PubKamrupCollege #Confession`;
+}
+async function shareInstagram(){
+  let text=makeText(); if(!text)return;
+  if(navigator.share){
+    try{await navigator.share({title:"💙নীলাৰ দেশ💙",text:text})}catch(e){}
+  }else{
+    await navigator.clipboard.writeText(text);
+    alert("Caption copy hoi gol! Instagram khuli paste kori diya");
+    window.open("https://www.instagram.com/pkc_confessionn/","_blank");
+  }
+}
+async function copyCaption(){
+  let text=makeText(); if(!text)return;
+  await navigator.clipboard.writeText(text);
+  alert("✅ Caption copy hoi gol!");
+}
+function openInsta(){window.open("https://www.instagram.com/pkc_confessionn/","_blank")}
+</script>
 </body>
 </html>

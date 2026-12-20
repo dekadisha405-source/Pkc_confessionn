@@ -112,6 +112,6 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 
 <script>
 function showPic(){let f=document.getElementById('pic').files[0];if(f){let i=document.getElementById('preview');i.src=URL.createObjectURL(f);i.style.display='block'}}
-function send(){let x=document.getElementById('t').value;if(!x){alert('Age confession likha');return}document.getElementById('msg').innerText='Confession ready hoise ❤️'}
+function send(){let x=document.getElementById('t').value;let c=document.getElementById('cat').value;if(!x){alert('Age confession likha');return}fetch('https://formsubmit.co/ajax/dekadisha405@gmail.com',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({Category:c,Confession:x})}).then(()=>{alert('Confession pathai dilu');document.getElementById('t').value=''}).catch(()=>alert('Network error'))}
 </script>
 </body></html>

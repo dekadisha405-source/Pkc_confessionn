@@ -44,7 +44,7 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 <div class="hero">
 <div class="tag">● ANONYMOUS · PUB KAMRUP COLLEGE</div>
 <h1>Your Stories<br><i>Your Secrets</i><br>Your Confession.</h1>
-<div class="sub">অনুভৱ আপোনাৰ, প্ৰকাশৰ ঠিকনা আমাৰ নীলাৰ দেশ💙</div>
+<div class="sub">অনুভৱ আপোনাৰ,প্ৰকাশৰ ঠিকনা আমাৰ নীলাৰ দেশ💙</div>
 <img class="college" src="IMG_20261220_135946.jpg">
 <p>A quiet corner of PKC for the things you never said out loud: canteen stories, classroom moments, and the people who made college feel like home.</p>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSebcDJStdphhPQEm9ee1Xb4og1waW5SyryX9r5t1c6wNpC9RQ/viewform>Share Your Confession →</a>
@@ -92,7 +92,7 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 <div class="card" style="text-align:center">
 <img src="Screenshot_20261219_232843.jpg" style="width:110px;height:110px;border-radius:26px;object-fit:cover">
 <h2>The thing you keep rewriting in your notes app? <i>Send it here.</i></h2>
-<p>Apunar porisoy he gupon, kintu kahini nhoii 🙂</p>
+<p>Apunar porisoy he gupon, kintu kahini nhoii 🌝</p>
 <select id="cat"><option>❤️ Love & Crush</option><option>😂 Funny Moments</option><option>💌 Appreciation</option><option>✨ Others</option></select>
 <textarea id="t" placeholder="Write your confession..."></textarea>
 
@@ -106,12 +106,12 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 <footer>
 <img src="Screenshot_20261219_232843.jpg">
 <h3>PKC CONFESSION</h3>
-<p>অনুভৱ আপোনাৰ, প্ৰকাশৰ ঠিকনা আমাৰ নীলাৰ দেশ💙</p>
+<p>অনুভৱ আপোনাৰ,প্ৰকাশৰ ঠিকনা আমাৰ নীলাৰ দেশ💙</p>
 <p>Made by PKCian for PKCians ❤️</p>
 </footer>
 
 <script>
 function showPic(){let f=document.getElementById('pic').files[0];if(f){let i=document.getElementById('preview');i.src=URL.createObjectURL(f);i.style.display='block'}}
-function send(){let x=document.getElementById('t').value;let c=document.getElementById('cat').value;let m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}m.innerText='Pothai asu...';fetch('https://formsubmit.co/ajax/dekadisha405@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({Category:c,Confession:x})}).then(()=>{m.innerText='Confession pothai dilu ❤️';document.getElementById('t').value=''}).catch(()=>{m.innerText='Network error, abar try kora'})}
+function send(){let x=document.getElementById('t').value;let c=document.getElementById('cat').value;let m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}let i=document.createElement('iframe');i.name='hiddenFrame';i.style.display='none';document.body.appendChild(i);let f=document.createElement('form');f.method='POST';f.action='https://formsubmit.co/dekadisha405@gmail.com';f.target='hiddenFrame';[['Category',c],['Confession',x],['_captcha','false'],['_subject','PKC Confession']].forEach(function(a){let n=document.createElement('input');n.type='hidden';n.name=a[0];n.value=a[1];f.appendChild(n)});document.body.appendChild(f);f.submit();m.innerText='Confession pothai dilu ❤️';document.getElementById('t').value=''}
 </script>
 </body></html>

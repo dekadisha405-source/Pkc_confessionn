@@ -48,7 +48,15 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 .flap-left,.flap-right,.flap-bottom{position:absolute;bottom:0;z-index:2;pointer-events:none}
 .flap-left{left:0;width:55%;height:125px;background:#f4f8ff;clip-path:polygon(0 0,100% 100%,0 100%);filter:drop-shadow(3px -2px 3px rgba(0,0,0,.12))}
 .flap-right{right:0;width:55%;height:125px;background:#eef5ff;clip-path:polygon(100% 0,100% 100%,0 100%);filter:drop-shadow(-3px -2px 3px rgba(0,0,0,.12))}
-.flap-bottom{left:8%;width:84%;height:105px;background:linear-gradient(#3b7bd4,#1d55ad);clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:20px}
+.flap-bottom{left:8%;width:84%;height:105px;background:linear-gradient(#3b7bd4,#1d55ad);clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:20px}.envelope-box{position:relative;max-width:520px;margin:20px auto;background:linear-gradient(135deg,#3b82f6,#1d4ed8);border-radius:18px;padding:75px 18px 35px;overflow:hidden;box-shadow:0 15px 35px rgba(37,99,235,.35)}
+.envelope-box:before{content:"";position:absolute;top:0;left:0;width:100%;height:70px;background:#1e40af;clip-path:polygon(0 0,100% 0,50% 100%)}
+.envelope-box textarea{position:relative;z-index:2;width:100%;height:150px;background:#fff;border:none;border-radius:12px;padding:15px;font-size:16px;resize:none;outline:none;box-sizing:border-box}
+.seal{position:absolute;z-index:3;top:38px;left:50%;transform:translateX(-50%);width:46px;height:46px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.stamp{position:absolute;z-index:3;top:12px;right:12px;width:42px;height:50px;background:#eff6ff;border:2px dashed #93c5fd;border-radius:4px}
+.flap-left,.flap-right,.flap-bottom{position:absolute;z-index:1;pointer-events:none}
+.flap-left{left:0;bottom:0;width:50%;height:90px;background:rgba(255,255,255,.14);clip-path:polygon(0 0,100% 100%,0 100%)}
+.flap-right{right:0;bottom:0;width:50%;height:90px;background:rgba(255,255,255,.14);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.flap-bottom{left:0;bottom:0;width:100%;height:55px;background:rgba(30,64,175,.35);clip-path:polygon(0 100%,50% 0,100% 100%)}
 </style>
 <header>
 <img src="Screenshot_20261219_232843.jpg">

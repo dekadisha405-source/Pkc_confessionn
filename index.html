@@ -116,4 +116,4 @@ function send(){let x=document.getElementById('t').value;if(!x){alert('Age confe
 </script>
 <script>
 async function send(){let x=document.getElementById('t').value;if(!x){alert('Age confession likha');return}let d=new FormData();d.append('entry.2038140789',document.getElementById('cat').value);d.append('entry.2002790018',x);await fetch('https://docs.google.com/forms/d/e/1FAIpQLSebcDJStdphhPQEm9ee1Xb4og1waW5SyryX9r5t1c6wNpC9RQ/formResponse',{method:'POST',mode:'no-cors',body:d});alert('Confession ready hoise');document.getElementById('t').value='';}
-</script></body></html>
+</script><script>document.querySelector('button').onclick=send;</script></body></html>

@@ -135,8 +135,11 @@ footer img{width:90px;height:90px;border-radius:22px;object-fit:cover}
 function showPic(){let f=document.getElementById('pic').files[0];if(f){let i=document.getElementById('preview');i.src=URL.createObjectURL(f);i.style.display='block'}}
 function send(){let x=document.getElementById('t').value;let c=document.getElementById('cat').value;let m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}let i=document.createElement('iframe');i.name='hiddenFrame';i.style.display='none';document.body.appendChild(i);let f=document.createElement('form');f.method='POST';f.action='https://formsubmit.co/dekadisha405@gmail.com';f.target='hiddenFrame';[['Category',c],['Confession',x],['_captcha','false'],['_subject','PKC Confession']].forEach(function(a){let n=document.createElement('input');n.type='hidden';n.name=a[0];n.value=a[1];f.appendChild(n)});document.body.appendChild(f);f.submit();m.innerText='Confession pothai dilu ❤️';document.getElementById('t').value=''}
 </script>138  <script>
-139  function stylish(s){
-140  ...
-141  }
-142  </script>
-143  </body></html>
+  function stylish(s){
+ ...
+   const a="𝒂𝒃𝒄𝒅𝒆𝒇𝒈𝒉𝒊𝒋𝒌𝒍𝒎𝒏𝒐𝒑𝒒𝒓𝒔𝒕𝒖𝒗𝒘𝒙𝒚𝒛";
+  const A="𝑨𝑩𝑪𝑫𝑬𝑭𝑮𝑯𝑰𝑱𝑲𝑳𝑴𝑵𝑶𝑷𝑸𝑹𝑺𝑻𝑼𝑽𝑾𝑿𝒀𝒁";
+  return s.replace(/[a-z]/g,c=>[...a][c.charCodeAt(0)-97])
+          .replace(/[A-Z]/g,c=>[...A][c.charCodeAt(0)-65]);
+ </script>
+    </body></html>

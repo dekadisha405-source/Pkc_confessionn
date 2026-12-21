@@ -150,4 +150,4 @@ function send(){let x=document.getElementById('t').value;let c=document.getEleme
   return s.replace(/[a-z]/g,c=>[...a][c.charCodeAt(0)-97])
           .replace(/[A-Z]/g,c=>[...A][c.charCodeAt(0)-65]);
     }function stylish(s){return s.replace(/[a-z]/g,c=>String.fromCodePoint(0x1D482+c.charCodeAt(0)-97)).replace(/[A-Z]/g,c=>String.fromCodePoint(0x1D468+c.charCodeAt(0)-65));}
-    </script></body></html>
+    </script><script>document.querySelectorAll('textarea')[1]?.remove();const e=document.querySelector('.envelope-box'),c=document.getElementById('cat'),b=document.querySelector('button[onclick="send()"]'),m=document.getElementById('msg');c.style.margin='16px 0 10px';e.after(c,b,m);</script>/body></html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin</title><style>body{font-family:sans-serif;background:#eef3ff;padding:16px}.c{background:#fff;border-radius:16px;padding:18px;margin:12px 0;font-size:18px;line-height:1.5;box-shadow:0 4px 16px #0002}button{background:#2456e6;color:#fff;border:0;border-radius:20px;padding:10px 18px;font-weight:bold;margin-top:12px}.t{color:#888;font-size:13px}</style></head><body><h2>PKC Confessions</h2><div id="l">Loading...</div><script>
+let logo='',stamp='';
+function rr(x,a,b,w,h,r){x.beginPath();x.roundRect(a,b,w,h,r)}
+async function post(msg){const cv=document.createElement('canvas');cv.width=cv.height=1080;const x=cv.getContext('2d');
+const g=x.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#2f66f0');g.addColorStop(1,'#1b46c8');x.fillStyle=g;x.fillRect(0,0,1080,1080);
+x.fillStyle='#1d49bd';x.beginPath();x.moveTo(0,0);x.lineTo(540,330);x.lineTo(1080,0);x.closePath();x.fill();
+x.fillStyle='rgba(255,255,255,.08)';x.beginPath();x.moveTo(0,1080);x.lineTo(540,760);x.lineTo(1080,1080);x.closePath();x.fill();
+try{let im=new Image();im.src=logo;await im.decode();x.save();x.beginPath();x.arc(105,105,58,0,7);x.clip();x.drawImage(im,47,47,116,116);x.restore()}catch(e){}
+try{let im=new Image();im.src=stamp;await im.decode();x.save();x.translate(965,115);x.rotate(.04);x.fillStyle='#fff';x.fillRect(-72,-82,144,164);x.drawImage(im,-62,-72,124,144);x.restore()}catch(e){}
+x.fillStyle='#fff';x.font='bold 54px sans-serif';x.textAlign='left';x.fillText('pkc_confessionn',180,125);
+x.fillStyle='#fff';x.beginPath();x.arc(540,300,72,0,7);x.fill();x.font='76px sans-serif';x.textAlign='center';x.fillText('💙',540,328);
+x.fillStyle='#fff';rr(x,90,390,900,520,42);x.fill();
+x.fillStyle='#222';x.font='46px sans-serif';let words=msg.split(' '),line='',lines=[];for(let w of words){if(x.measureText(line+w).width>790){lines.push(line);line=''}line+=w+' '}lines.push(line);
+let y=650-(lines.length*32);for(let l of lines){x.fillText(l,540,y);y+=64}
+x.fillStyle='rgba(255,255,255,.85)';x.font='30px sans-serif';x.fillText('Apunar porisoy he gupon, kintu kahini nhoii 😉',540,1000);
+cv.toBlob(async b=>{const f=new File([b],'confession.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});else{let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='confession.png';a.click()}},'image/png')}
+(async()=>{const h=await(await fetch('index.html')).text();let imgs=[...h.matchAll(/<img[^>]+src="([^"]+)"/g)].map(m=>m[1]);logo=imgs[0]||'';stamp=imgs.find(s=>s!=logo)||'';const u=h.match(/https:\/\/[a-z0-9]+\.supabase\.co/)[0];const k=h.match(/eyJ[A-Za-z0-9._-]+/)[0];const r=await fetch(u+'/rest/v1/confessions?select=*&order=created_at.desc',{headers:{apikey:k,Authorization:'Bearer '+k}});const d=await r.json();window.msgs=d.map(x=>x.message);document.getElementById('l').innerHTML=d.map((x,i)=>'<div class="c"><div class="t">'+new Date(x.created_at).toLocaleString()+'</div>'+x.message.replace(/</g,'&lt;')+'<br><button onclick="post(msgs['+i+'])">Instagram t Post 📸</button></div>').join('')||'Confession nai'})()
+</script></body></html>

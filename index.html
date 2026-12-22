@@ -161,3 +161,6 @@ function send(){let x=document.getElementById('t').value;let c=document.getEleme
 <script>
 async function send(){let x=document.getElementById('t').value.trim(),c=document.getElementById('cat').value,m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}let r=await fetch('https://rykzpvhwpjvrxpamksdh.supabase.co/rest/v1/confessions',{method:'POST',headers:{apikey:'sb_publishable_qN30WtmbzJn_yLgCvgldEg_C3msdG6A',`','Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({confession:x,category:c})});m.innerText=r.ok?'Confession pothai dilu ❤️':'Bhool hol, abar try kora';if(r.ok)document.getElementById('t').value=''}
 </script>
+<script>
+async function send(){let x=document.getElementById('t').value.trim(),c=document.getElementById('cat').value,m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:x,category:c})});m.innerText=r.ok?'Confession pothai dilu ❤️':'Bhool hol, abar try kora';if(r.ok)document.getElementById('t').value=''}
+</script>

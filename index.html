@@ -212,3 +212,15 @@ let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'applicatio
 if(r.ok)t.value='';
 }
 </script>
+<script>
+async function send(){
+let t=document.getElementById('t'),x=t.value.trim(),c=document.getElementById('cat').value;
+if(!x)return;
+let f=document.querySelectorAll('.flap-left,.flap-right,.flap-bottom');
+f.forEach(e=>e.style.display='none');
+let cv=await html2canvas(document.querySelector('.envelope-box'),{scale:3,useCORS:true,backgroundColor:null});
+f.forEach(e=>e.style.display='');
+let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:x,category:c,image:cv.toDataURL('image/png')})});
+if(r.ok)t.value='';
+}
+</script>

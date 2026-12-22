@@ -164,3 +164,32 @@ async function send(){let x=document.getElementById('t').value.trim(),c=document
 <script>
 async function send(){let x=document.getElementById('t').value.trim(),c=document.getElementById('cat').value,m=document.getElementById('msg');if(!x){m.innerText='Age confession likha';return}let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:x,category:c})});m.innerText=r.ok?'Confession pothai dilu ❤️':'Bhool hol, abar try kora';if(r.ok)document.getElementById('t').value=''}
 </script>
+<script>
+async function send(){
+let x=document.getElementById('t').value.trim(),c=document.getElementById('cat').value,m=document.getElementById('msg');
+if(!x){m.innerText='Age confession likha';return}
+m.innerText='Pothai asu...';
+let cv=document.createElement('canvas');cv.width=1080;cv.height=1080;
+let g=cv.getContext('2d');
+let gr=g.createLinearGradient(0,0,0,1080);gr.addColorStop(0,'#2196f3');gr.addColorStop(1,'#0d47a1');
+g.fillStyle=gr;g.fillRect(0,0,1080,1080);
+g.fillStyle='rgba(255,255,255,.7)';
+for(let i=0;i<80;i++){g.beginPath();g.arc(Math.random()*1080,Math.random()*1080,Math.random()*3+1,0,7);g.fill()}
+g.textAlign='center';g.fillStyle='#fff';
+g.font='bold 54px Arial';g.fillText('💌 PKC CONFESSIONS',540,150);
+g.font='36px Arial';g.fillText('Anonymous • No one will know',540,210);
+g.fillStyle='#fff';g.beginPath();g.roundRect(90,300,900,500,50);g.fill();
+g.fillStyle='#1565c0';g.font='bold 40px Arial';g.fillText('🏷 '+c,540,390);
+g.fillStyle='#222';g.font='bold 52px Arial';
+let words=x.split(' '),lines=[],line='';
+for(let w of words){if(g.measureText(line+' '+w).width>760){lines.push(line);line=w}else line=line?line+' '+w:w}
+lines.push(line);
+lines.slice(0,6).forEach((l,i)=>g.fillText(l,540,500+i*70));
+g.fillStyle='#fff';g.font='bold 44px Arial';
+g.fillText('@pkc_confessionn ❤️',540,930);
+let img=cv.toDataURL('image/png');
+let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:x,category:c,image:img})});
+m.innerText=r.ok?'Confession pothai dilu ❤️':'Bhool hol, abar try kora';
+if(r.ok)document.getElementById('t').value='';
+}
+</script>

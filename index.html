@@ -193,3 +193,22 @@ m.innerText=r.ok?'Confession pothai dilu ❤️':'Bhool hol, abar try kora';
 if(r.ok)document.getElementById('t').value='';
 }
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+async function send(){
+let t=document.getElementById('t'),x=t.value.trim(),c=document.getElementById('cat').value,m=document.getElementById('msg');
+if(!x)return;
+let el=t;
+while(el&&!(el.innerText&&el.innerText.includes('pkc_confessionn')&&el.offsetHeight>300))el=el.parentElement;
+let d=document.createElement('div');
+d.innerText=x;
+d.style.cssText=getComputedStyle(t).cssText;
+d.style.whiteSpace='pre-wrap';d.style.wordBreak='break-word';d.style.overflow='hidden';
+t.style.display='none';t.parentNode.insertBefore(d,t);
+let cv=await html2canvas(el,{scale:3,useCORS:true,backgroundColor:null});
+d.remove();t.style.display='';
+let img=cv.toDataURL('image/png');
+let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:x,category:c,image:img})});
+if(r.ok)t.value='';
+}
+</script>

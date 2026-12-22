@@ -224,3 +224,10 @@ let r=await fetch('/api/send',{method:'POST',headers:{'Content-Type':'applicatio
 if(r.ok)t.value='';
 }
 </script>
+<script>
+document.querySelectorAll('*').forEach(e=>{
+if(e.children.length==0&&e.textContent.trim()=='pkc_confessionn'){
+e.textContent='ᴘᴋᴄ_ᴄᴏɴꜰᴇꜱꜱɪᴏɴɴ';
+e.style.letterSpacing='2px';
+}});
+</script>

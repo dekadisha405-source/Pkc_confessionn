@@ -291,3 +291,12 @@ e.style.textAlign='left';
 });
 },800);
 </script>
+<script>
+setTimeout(()=>{
+let b=document.querySelector('.envelope-box>div');
+let l=document.querySelector('header img').src;
+document.querySelectorAll('.pklogo').forEach(e=>e.remove());
+b.style.marginBottom='38px';
+b.innerHTML=`<div style="display:flex;align-items:center;gap:12px;text-align:left"><img src="${l}" style="width:52px;height:52px;border-radius:12px;object-fit:cover"><div><div style="font-family:'Playfair Display',serif;font-size:19px;font-weight:800;letter-spacing:2px;color:#fff">PKC_CONFESSIONN</div><div style="height:3px;margin:5px 0;background:linear-gradient(90deg,#facc15,transparent);border-radius:99px"></div><div style="font-size:10px;letter-spacing:4px;color:#fde68a">PUB KAMRUP COLLEGE</div></div></div>`;
+},1000);
+</script>

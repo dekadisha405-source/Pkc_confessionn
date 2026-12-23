@@ -276,3 +276,18 @@ e.style.textAlign='left';
 });
 },800);
 </script>
+<script>
+setTimeout(()=>{
+document.querySelectorAll('.envelope-box *').forEach(e=>{
+let t=e.textContent.trim();
+if(e.children.length==0&&t.includes('PKC')&&t.includes('CONFESSIONN')&&!t.includes('@')&&!e.dataset.done){
+e.dataset.done=1;
+e.innerHTML='PKC_CONFESSIONN<div style="height:4px;width:85%;background:linear-gradient(90deg,#f5c542,#b8860b);border-radius:4px;transform:rotate(-1deg);margin:1px 0 3px"></div><span style="font-size:13px;letter-spacing:1px">PUB KAMRUP COLLEGE</span>';
+e.style.fontFamily="'Caveat Brush',cursive";
+e.style.fontSize='20px';
+e.style.lineHeight='1.2';
+e.style.textAlign='left';
+}
+});
+},800);
+</script>

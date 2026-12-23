@@ -376,3 +376,16 @@ t.innerHTML=`<div style="font-size:17px;font-weight:800;letter-spacing:2px;color
 }
 },4000);
 </script>
+<script>
+let pkc=setInterval(()=>{
+let box=document.querySelector('.envelope-box');
+if(!box)return;
+let t=[...box.querySelectorAll('div')].filter(d=>d.textContent.trim()=='PKC_CONFESSIONN').pop();
+if(t&&!t.dataset.done){
+t.dataset.done=1;
+t.innerHTML='<div style="font-size:16px;font-weight:800;letter-spacing:1px;color:#fff">PKC_CONFESSIONN</div><div style="font-size:9px;letter-spacing:3px;color:#bfdbfe;margin-top:3px">PUB KAMRUP COLLEGE</div>';
+clearInterval(pkc);
+}
+},500);
+setTimeout(()=>clearInterval(pkc),12000);
+</script>

@@ -324,3 +324,18 @@ h.innerHTML=`<div style="display:flex;align-items:center;gap:12px"><img src="${l
 box.style.paddingTop='20px';
 },2000);
 </script>
+<style>.envelope-box::before{display:none!important}</style>
+<script>
+setTimeout(()=>{
+let box=document.querySelector('.envelope-box');
+let l=document.querySelector('header img').src;
+[...box.children].forEach(c=>{
+if(!c.querySelector('textarea')&&!c.textContent.includes('@PKC'))c.style.display='none';
+});
+let d=document.createElement('div');
+d.style.cssText='position:relative;z-index:5;margin-bottom:14px';
+d.innerHTML=`<div style="display:flex;align-items:center;gap:12px"><img src="${l}" style="width:52px;height:52px;border-radius:12px;object-fit:cover"><div><div style="font-family:'Playfair Display',serif;font-size:19px;font-weight:800;letter-spacing:2px;color:#fff">PKC_CONFESSIONN</div><div style="height:3px;margin:5px 0;background:linear-gradient(90deg,#facc15,transparent);border-radius:99px"></div><div style="font-size:10px;letter-spacing:4px;color:#fde68a">PUB KAMRUP COLLEGE</div></div></div>`;
+box.prepend(d);
+box.style.paddingTop='20px';
+},2000);
+</script>

@@ -367,3 +367,12 @@ d.innerHTML=`
 box.appendChild(d);
 },3500);
 </script>
+<script>
+setTimeout(()=>{
+let box=document.querySelector('.envelope-box');
+let t=[...box.querySelectorAll('div')].find(d=>d.textContent.trim()=='PKC_CONFESSIONN');
+if(t){
+t.innerHTML=`<div style="font-size:17px;font-weight:800;letter-spacing:2px;color:#fff">PKC_CONFESSIONN</div><div style="font-size:9px;letter-spacing:3px;color:#bfdbfe;margin-top:3px">PUB KAMRUP COLLEGE</div>`;
+}
+},4000);
+</script>

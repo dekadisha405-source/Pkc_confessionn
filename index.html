@@ -339,3 +339,31 @@ box.prepend(d);
 box.style.paddingTop='20px';
 },2000);
 </script>
+<style>.envelope-box::before{display:block!important;background:#1e40af!important}</style>
+<script>
+setTimeout(()=>{
+let box=document.querySelector('.envelope-box');
+let logo=document.querySelector('header img').src;
+let college=[...box.querySelectorAll('img')].find(i=>i.src!=logo);
+let cs=college?college.src:logo;
+[...box.children].forEach(c=>{
+c.style.display='';
+if(c.tagName=='DIV'&&!c.querySelector('textarea'))c.style.display='none';
+if(c.tagName=='IMG')c.style.display='none';
+});
+box.style.cssText+=';background:linear-gradient(180deg,#2f6bff,#1d4ed8)!important;border-radius:24px!important;padding:86px 18px 58px!important;position:relative;overflow:hidden';
+let t=box.querySelector('textarea');
+t.placeholder='Dear Admin,...';
+t.style.cssText='display:block;width:100%;height:185px;background:#fff!important;color:#1e3a8a!important;border:none!important;border-radius:18px;padding:18px;font-size:17px;position:relative;z-index:3;box-sizing:border-box';
+let d=document.createElement('div');
+d.innerHTML=`
+<div style="position:absolute;top:14px;left:16px;right:16px;display:flex;align-items:center;gap:10px;z-index:5">
+<img src="${logo}" style="width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #fff">
+<div style="flex:1;font-size:18px;font-weight:800;letter-spacing:2px;color:#fff">PKC_CONFESSIONN</div>
+<img src="${cs}" style="width:62px;height:62px;border-radius:12px;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.3)">
+</div>
+<div style="position:absolute;top:64px;left:50%;transform:translateX(-50%);width:58px;height:58px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:5;box-shadow:0 6px 16px rgba(0,0,0,.25)">💙</div>
+<div style="position:absolute;bottom:16px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:1px;color:#fff;z-index:5">📸 @PKC_CONFESSIONN</div>`;
+box.appendChild(d);
+},3500);
+</script>

@@ -390,39 +390,7 @@ clearInterval(pkc);
 setTimeout(()=>clearInterval(pkc),12000);
 </script>
 <script>
-setTimeout(()=>{
-let box=document.querySelector('.envelope-box');
-let d=document.createElement('div');
-d.textContent='PUB KAMRUP COLLEGE';
-d.style.cssText='position:absolute;top:42px;left:72px;font-size:9px;letter-spacing:3px;color:#bfdbfe;z-index:6;font-weight:700';
-box.appendChild(d);
-},4500);
-</script>
-<script>
-setTimeout(()=>{
-let box=document.querySelector('.envelope-box');
-[...box.querySelectorAll('div')].forEach(d=>{
-if(d.textContent.trim()=='PUB KAMRUP COLLEGE')d.remove();
-});
-let d=document.createElement('div');
-d.textContent='PUB KAMRUP COLLEGE';
-d.style.cssText='position:absolute;top:62px;left:74px;font-size:9px;letter-spacing:3px;color:#bfdbfe;z-index:6;font-weight:700';
-box.appendChild(d);
-},5000);
-</script>
-<script>
-setTimeout(()=>{
-let box=document.querySelector('.envelope-box');
-[...box.querySelectorAll('div')].forEach(d=>{
-if(d.textContent.trim()=='PUB KAMRUP COLLEGE')d.remove();
-});
-box.style.paddingBottom='82px';
-let d=document.createElement('div');
-d.textContent='PUB KAMRUP COLLEGE';
-d.style.cssText='position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:11px;letter-spacing:4px;color:#bfdbfe;z-index:6;font-weight:700';
-box.appendChild(d);
-},6000);
-</script>
+
 <style>.envelope-box{opacity:1!important;animation:none!important}.envelope-box::before{display:block!important;background:#1e40af!important}</style>
 <script>
 for(let i=1;i<10000;i++)clearTimeout(i);
